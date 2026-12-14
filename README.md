@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-I'm a Computer Science undergraduate (2027 batch) and an aspiring Full Stack Developer passionate about building practical and scalable web applications.<br><br>I specialize in JavaScript and the MERN stack, working with React.js, Node.js, Express.js, MongoDB, and REST APIs. I have hands-on experience with JWT authentication, role-based authorization, database integration, and full-stack application development.<br><br>My projects include BharatSafar, a full-stack travel platform, and AnnaDarpan, an AI-powered smart ration distribution platform.<br<br>Currently, I'm strengthening my backend development skills, exploring AI integration and modern software engineering practices, and building real-world projects.
+I'm a Computer Science undergraduate (2027 batch) and an aspiring Full Stack Developer passionate about building practical and scalable web applications.<br><br>I specialize in JavaScript and the MERN stack, working with React.js, Node.js, Express.js, MongoDB, and REST APIs. I have hands-on experience with JWT authentication, role-based authorization, database integration, and full-stack application development.<br><br>My projects include BharatSafar, a full-stack travel platform, and AnnaDarpan, an AI-powered smart ration distribution platform.<br><br>Currently, I'm strengthening my backend development skills, exploring AI integration and modern software engineering practices, and building real-world projects.
 
 
 ## 🌐 Socials:
